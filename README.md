@@ -1,3 +1,16 @@
+Team ID : LTVIP2026TMIDS58683
+
+Team Size : 1
+
+Team Leader : Thirumalasetty Venkatasivasai
+I have done my project with the gudie of myself,from the knownledge of the previous experience in the full stack mern.
+
+
+
+
+
+
+
 <h1 align="center"> 🛍️ ShopSmart – Your Smart Shopping Companion</h1>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
